@@ -1,0 +1,13 @@
+# Uniquement après contrôle des sites existants et émission du certificat.
+server {
+    listen 443 ssl;
+    server_name ai.example.org;
+    ssl_certificate /etc/letsencrypt/live/ai.example.org/fullchain.pem;
+    ssl_certificate_key /etc/letsencrypt/live/ai.example.org/privkey.pem;
+    location / {
+        proxy_pass http://127.0.0.1:8787;
+        proxy_set_header Host $host;
+        proxy_set_header X-Forwarded-Proto https;
+        proxy_read_timeout 180s;
+    }
+}
