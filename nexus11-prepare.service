@@ -1,0 +1,19 @@
+[Unit]
+Description=Nexus V1.1 - préparation et benchmark
+After=network-online.target
+[Service]
+Type=oneshot
+User=nexusv1
+WorkingDirectory=/opt/nexus11
+ExecStart=/bin/bash prepare.sh
+TimeoutStartSec=3600
+Nice=10
+CPUQuota=375%
+MemoryMax=5G
+MemorySwapMax=0
+NoNewPrivileges=yes
+ProtectSystem=strict
+ReadWritePaths=/opt/nexus11
+ProtectHome=yes
+PrivateTmp=yes
+UMask=0077

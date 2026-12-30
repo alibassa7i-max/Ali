@@ -1,0 +1,24 @@
+[Unit]
+Description=Nexus V1.1 - apprentissage CPU
+After=local-fs.target
+StartLimitBurst=3
+StartLimitIntervalSec=600
+[Service]
+User=nexusv1
+WorkingDirectory=/opt/nexus11
+ExecStart=/opt/nexus-v1/venv/bin/python -u coach.py train
+Restart=on-failure
+RestartSec=20s
+TimeoutStopSec=90s
+Nice=10
+CPUQuota=375%
+MemoryMax=5G
+MemorySwapMax=0
+NoNewPrivileges=yes
+ProtectSystem=strict
+ReadWritePaths=/opt/nexus11
+ProtectHome=yes
+PrivateTmp=yes
+UMask=0077
+[Install]
+WantedBy=multi-user.target

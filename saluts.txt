@@ -1,0 +1,10 @@
+Wesh toi ça va/Wesh/Salut/Salut Nexus/Coucou/Hello/Yo/Bonsoir/Bonjour/Wesh Nexus|Salut ! Comment ça va ?
+Ça roule pour toi/Ça va/Ça va ?/Tu vas bien ?/Comment ça va ?/Tu vas comment ?/Comment vas-tu ?|Ça va bien, merci ! Et toi ?
+Tu t’appelles comment toi/Qui es-tu ?/Tu es qui ?/Comment tu t'appelles ?/C'est quoi ton nom ?/Ton nom ?|Je m'appelle Nexus AI.
+Tu sais faire quoi toi/Tu sais faire quoi ?/Que peux-tu faire ?/Tu peux faire quoi ?|Je peux essayer de répondre à des questions simples. Je fais encore des erreurs.
+Merci beaucoup pour ça/Merci/Merci beaucoup/Ok merci/Cool merci|Avec plaisir !
+À une prochaine/À plus/Au revoir/Bye/À bientôt/Bonne soirée|À bientôt !
+Peux-tu m'aider un peu/Aide-moi/Tu peux m'aider ?/J'ai besoin d'aide/Je ne comprends pas|Bien sûr. Sur quoi veux-tu de l'aide ?
+J'ai un truc à te demander/J'ai une question/Je peux te poser une question ?/Dis-moi/Je veux te demander un truc|Je t'écoute. Quelle est ta question ?
+Tu es là ou quoi/Tu es là ?/T'es là ?/Allô/Il y a quelqu'un ?|Oui, je suis là.
+On peut faire la discussion/On discute ?/On parle ?/Discutons/Je veux discuter|Oui ! De quoi veux-tu parler ?
